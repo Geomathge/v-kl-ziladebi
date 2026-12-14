@@ -1,0 +1,309 @@
+.fw {
+  background: #ffffffed;
+  border-radius: 26px;
+  box-shadow: 0 12px 36px #1e407616;
+  padding: clamp(10px, 2vw, 24px);
+  color: #253650;
+  font:
+    600 14px/1.55 system-ui,
+    sans-serif;
+  max-width: 1030px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+  text-align: center;
+}
+.fw header,
+.fw-tools,
+.fw-row,
+.fw-actions,
+.fw-eq,
+.fw-model,
+.fw-num,
+.fw button,
+.fw-sum {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.fw header,
+.fw-tools {
+  justify-content: space-between;
+}
+.fw h2 {
+  font-size: clamp(16px, 2vw, 21px);
+  font-weight: 850;
+}
+.fw button,
+.fw select {
+  background: white;
+  color: #384766;
+  border: 1px solid #d9e1ef;
+  border-radius: 13px;
+  min-height: 43px;
+  padding: 8px 13px;
+  font-weight: 750;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 0.18s;
+}
+.fw button:disabled {
+  opacity: 0.48;
+  cursor: default;
+}
+.fw button:hover:not(:disabled) {
+  border-color: #6366f1;
+}
+.fw button:focus-visible,
+.fw input:focus {
+  outline: 3px solid #7dd3fc;
+  outline-offset: 1px;
+}
+.fw button[aria-pressed="true"] {
+  background: #eef2ff;
+  border-color: #6466ef;
+  color: #4338ca;
+}
+.fw .main,
+.fw .fw-modes [aria-pressed="true"],
+.fw .fw-tools [aria-pressed="true"] {
+  background: #4f46e5;
+  color: white;
+  border-color: #4f46e5;
+}
+.fw-row button {
+  flex: 1 1 auto;
+}
+.fw-cats button,
+.fw-modes button {
+  flex: 1 1 29%;
+  font-size: 14px;
+}
+.fw-cats b {
+  display: block;
+  font:
+    600 21px Georgia,
+    serif;
+  margin-top: 4px;
+}
+.fw-modes {
+  border-top: 1px solid #e1e8f3;
+  padding-top: 12px;
+}
+.fw-modes .fw-row {
+  background: #f1f5f9;
+  border-radius: 16px;
+  padding: 4px;
+}
+.fw-modes button:not([aria-pressed="true"]) {
+  background: transparent;
+  border-color: transparent;
+}
+.fw-board {
+  padding: clamp(9px, 2vw, 18px);
+  background: #f7faff;
+  border: 1px solid #dbe6f9;
+  border-radius: 19px;
+  display: grid;
+  gap: 14px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.fw-sum {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: start;
+}
+.fw-sum strong {
+  font-size: 26px;
+  margin-top: 14px;
+}
+.fw-operand {
+  display: grid;
+  justify-items: center;
+  gap: 7px;
+  min-width: 0;
+  color: #1d4ed8;
+}
+.fw-operand:last-child {
+  color: #ad5300;
+}
+.fw-eq {
+  margin: 9px 0;
+  font-size: 17px;
+}
+.fw-num {
+  display: inline-flex;
+  vertical-align: middle;
+  flex-wrap: nowrap;
+  gap: 5px;
+  font: 700 26px/1.12 system-ui;
+}
+.fw-f {
+  display: grid;
+  text-align: center;
+  gap: 3px;
+  font-size: 22px;
+  min-width: 25px;
+}
+.fw-f:before {
+  content: "";
+  height: 2px;
+  background: currentColor;
+  grid-row: 2;
+}
+.fw input {
+  width: 3.1em;
+  height: 37px;
+  font: 600 18px system-ui;
+  text-align: center;
+  background: white;
+  border: 1px solid #96a7cd;
+  border-radius: 8px;
+}
+.fw-model {
+  gap: 5px;
+}
+.fw-model svg {
+  width: clamp(60px, 8vw, 100px);
+  height: auto;
+  overflow: visible;
+  max-width: 100%;
+}
+.fw-result {
+  margin-top: 12px;
+  background: white;
+  border: 1px solid #dfe7f5;
+  border-radius: 16px;
+  padding: 9px;
+}
+.fw small {
+  color: #526584;
+  font-size: 12px;
+}
+.fw-note {
+  background: #e9efff;
+  color: #373995;
+  border-radius: 12px;
+  padding: 10px;
+}
+.fw-note b {
+  margin-right: 10px;
+  white-space: nowrap;
+}
+.fw-note.good {
+  color: #065f46;
+  background: #d1fae5;
+}
+.fw-actions svg {
+  width: 17px;
+  height: 17px;
+}
+.fw progress {
+  width: 100%;
+  accent-color: #4f46e5;
+}
+.fw-report {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  flex-wrap: wrap;
+  padding: 6px;
+  border-bottom: 1px solid #dbe5f7;
+  overflow-wrap: anywhere;
+}
+.fw-enter {
+  animation: fwJoin 0.5s both;
+}
+@keyframes fwJoin {
+  from {
+    opacity: 0;
+    transform: translateY(-13px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (max-width: 620px) {
+  .fw button,
+  .fw select {
+    font-size: 11px;
+    padding: 6px;
+    min-height: 41px;
+  }
+  .fw-cats button {
+    flex: 1 1 100%;
+  }
+  .fw-cats span {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+  }
+  .fw-cats b {
+    font-size: 16px;
+    margin: 0;
+  }
+  .fw-row,
+  .fw-sum {
+    gap: 4px;
+  }
+  .fw-tools > * {
+    width: 100%;
+  }
+  .fw-modes button {
+    flex-direction: column;
+    gap: 4px;
+  }
+  .fw-model svg {
+    width: 54px;
+  }
+  .fw-operand .fw-eq {
+    font-size: 13px;
+    gap: 3px;
+  }
+  .fw input {
+    width: 2.65em;
+    font-size: 16px;
+  }
+  .fw-num {
+    font-size: 20px;
+  }
+  .fw-f {
+    font-size: 18px;
+  }
+  .fw {
+    font-size: 12px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fw * {
+    animation: none !important;
+  }
+}
+.fw fieldset {
+  min-width: 0;
+}
+.fw [hidden] {
+  display: none !important;
+}
+@keyframes fwRemove {
+  to {
+    fill: #f1f5f9;
+    stroke: #334155;
+  }
+}
+.fw g[style*="fwRemove"] path:last-child:not(:first-child) {
+  animation: fwErase 0.85s both;
+}
+@keyframes fwErase {
+  to {
+    opacity: 0;
+  }
+}
+.fw>header {justify-content:flex-end}
+.fw-cats .fw-row {align-items:stretch}
+.fw-cats .fw-row button {min-height:54px}

@@ -1,0 +1,21 @@
+.book-rules {text-align:left;font-size:14px;color:#273850;line-height:1.65}
+.book-rules details {border-top:1px solid #dee6f4}
+.book-rules summary {cursor:pointer;padding:12px 4px;color:#354278;font-weight:750}
+.book-rules small {display:inline-block;font-size:12px;color:#566883;margin-inline-start:6px}
+.book-rules h4 {font-weight:750}
+.book-rules .br-text {padding:5px 4px 12px;font-weight:500}
+.book-rules ol {list-style:decimal;padding-inline-start:24px}
+.book-rules li+li {margin-top:4px}
+.book-rules .br-example {margin:9px 0 2px;color:#3642a0;font-size:19px;font-weight:700;line-height:2.5}
+.book-rules .fw-f {font-size:17px}
+.book-rules .fw-num {font-size:20px}
+.fw .book-rules details {background:white;border:1px solid #dae3f4;border-radius:14px;padding-inline:14px}
+.fw .book-rules section {padding:10px 12px 0;border-radius:10px;margin-bottom:8px}
+.fw .book-rules .br-current {background:#eff5ff}
+.fw-sum .fw-operand {grid-template-rows:60px;align-content:start}
+.fw-sum .fw-operand>.fw-num:first-child {align-self:center}
+.fw-sum .fw-operand>.fw-model {align-items:flex-start}
+.fw-sum>strong {margin-top:0;line-height:60px}
+.fw-step-line {display:flex;gap:6px;align-items:center;justify-content:center}
+.fw-step-line i {display:block;height:5px;width:22px;border-radius:5px;background:#dce4f3}
+.fw-step-line .done {background:#6366f1}

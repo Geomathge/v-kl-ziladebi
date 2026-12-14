@@ -1,0 +1,82 @@
+.bookpicker {
+  font-size: 14px;
+  color: #23384d;
+}
+.bookpicker section + section,
+.bookpicker details {
+  border-top: 2px solid #cbd5e1;
+  margin-top: 18px;
+  padding-top: 16px;
+}
+.bookpicker h3,
+.bookpicker summary {
+  font-weight: 800;
+  margin-bottom: 10px;
+}
+.bookpicker summary {
+  cursor: pointer;
+  color: #095e69;
+}
+.bp-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr));
+  gap: 9px;
+}
+.bp-grid button,
+.bp-grid label {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  background: white;
+  border: 1px solid #ccdbe9;
+  border-radius: 14px;
+  cursor: pointer;
+  padding: 12px;
+  text-align: left;
+  font-size: 13px;
+}
+.bp-grid button:hover,
+.bp-grid button[aria-pressed="true"] {
+  background: #e2f9f3;
+  border-color: #059669;
+  color: #075947;
+  box-shadow: inset 0 0 0 1px #059669;
+}
+.bp-grid label,
+.bp-build {
+  flex-direction: row;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+}
+.bp-grid input {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  accent-color: #047857;
+}
+.bookpicker p {
+  margin-bottom: 10px;
+}
+.bp-build {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 12px;
+}
+.bp-build select,
+.bp-build button {
+  border: 1px solid #ccdbe9;
+  background: white;
+  padding: 9px;
+  border-radius: 10px;
+}
+.bp-build button {
+  font-weight: 700;
+  color: white;
+  background: #4338ca;
+  cursor: pointer;
+}
+.bp-build button:disabled {
+  opacity: 0.4;
+}

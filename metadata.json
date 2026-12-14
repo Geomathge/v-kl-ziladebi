@@ -1,0 +1,6 @@
+{
+  "name": "წილადები, მოქმედებები წილადებზე",
+  "description": "An interactive, kid-friendly fraction simulation sandbox with intuitive visual division, equivalence, matching, and comparison mechanics, styled with soft pastel Pixar-grade aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

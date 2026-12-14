@@ -1,0 +1,299 @@
+.th {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: minmax(0, 1fr);
+  color: #152341;
+  max-width: 940px;
+  margin: auto;
+  scroll-margin: 14px;
+  font-size: 14px;
+  container-type: inline-size;
+  --violet: #792ed6;
+}
+.th section,
+.th > .th-top {
+  background: white;
+  border: 1px solid #dce4f2;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 5px 18px #1a22640a;
+}
+.th .th-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  justify-content: space-between;
+}
+.th > .th-top,
+.th .th-settings,
+.th .th-work,
+.th .th-download {
+  padding: 20px;
+}
+.th h2,
+.th h3 {
+  font-weight: 800;
+  font-size: 18px;
+  line-height: 1.6;
+}
+.th h2 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+.th p {
+  color: #54617a;
+  line-height: 1.65;
+  margin: 5px 0;
+  font-size: 13px;
+}
+.th button {
+  background: white;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  justify-content: center;
+  padding: 10px 14px;
+  border: 1px solid #d9dfef;
+  border-radius: 13px;
+  cursor: pointer;
+  min-height: 44px;
+  font-weight: 700;
+  line-height: 1.55;
+  color: #3e3284;
+}
+.th button:hover:not(:disabled) {
+  border-color: var(--violet);
+  background: #f4edff;
+}
+.th button:focus-visible,
+.th input:focus-visible {
+  outline: 3px solid #60a5fa;
+  outline-offset: -3px;
+}
+.th button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+.th button svg,
+.th h2 svg {
+  width: 19px;
+  height: 19px;
+}
+.th .th-group.picked {
+  border-color: #c9a4f9;
+  box-shadow: 0 0 0 1px #dfc7ff;
+}
+.th button.th-head {
+  width: 100%;
+  justify-content: flex-start;
+  text-align: left;
+  background: #faf9ff;
+  border: none;
+  border-bottom: 1px solid #e8e3f4;
+  border-radius: 0;
+  padding: 17px 21px;
+  gap: 14px;
+  color: #19243b;
+}
+.th .th-head b {
+  display: block;
+  font-size: 17px;
+}
+.th .th-head small {
+  display: inline-block;
+  color: #6924b2;
+  background: #f1e8ff;
+  padding: 2px 8px;
+  border-radius: 7px;
+  margin-top: 4px;
+}
+.th .th-icon,
+.th .th-check {
+  flex: none;
+  display: grid;
+  place-items: center;
+  color: white;
+  width: 46px;
+  height: 46px;
+  border-radius: 15px;
+  background: linear-gradient(125deg, #a926e9, #6947eb);
+}
+.th .th-icon svg {
+  width: 25px;
+  height: 25px;
+}
+.th .th-check {
+  width: 24px;
+  height: 24px;
+  border-radius: 8px;
+  background: white;
+  border: 1.5px solid #c5cde0;
+  margin-left: auto;
+}
+.th .th-check:not(:empty) {
+  background: var(--violet);
+  border-color: var(--violet);
+}
+.th .th-check svg {
+  width: 16px;
+  height: 16px;
+  stroke-width: 3;
+}
+.th .th-list {
+  display: grid;
+  gap: 8px;
+  padding: 14px 18px 18px;
+}
+.th .th-list button {
+  width: 100%;
+  text-align: left;
+  justify-content: space-between;
+  color: #18233c;
+}
+.th .th-list button[aria-pressed="true"] {
+  border-color: #ceb1fc;
+  background: #faf6ff;
+}
+.th .th-list .th-check {
+  width: 20px;
+  height: 20px;
+  border-radius: 7px;
+}
+.th .th-counts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+  margin: 15px 0;
+}
+.th .th-counts label {
+  display: grid;
+  gap: 6px;
+  font-weight: 750;
+  font-size: 13px;
+}
+.th input {
+  min-width: 0;
+  width: 100%;
+  font-size: 18px;
+  font-weight: 700;
+  padding: 10px 8px;
+  background: #f8faff;
+  border-radius: 12px;
+  border: 1px solid #bac7e0;
+  text-align: center;
+}
+.th .th-primary,
+.th button.th-primary:hover:not(:disabled) {
+  background: var(--violet);
+  color: white;
+  border-color: var(--violet);
+}
+.th .th-settings .th-primary {
+  margin-top: 16px;
+  width: 100%;
+}
+.th .th-work {
+  display: grid;
+  gap: 13px;
+}
+.th progress {
+  width: 100%;
+  height: 9px;
+  accent-color: var(--violet);
+}
+.th .th-work .th-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  padding: 0;
+  font-size: 17px;
+}
+.th .th-number {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  vertical-align: middle;
+  margin: 4px 2px;
+}
+.th .th-frac {
+  display: grid;
+  line-height: 1.2;
+  text-align: center;
+  min-width: 1em;
+}
+.th .th-frac span:first-child {
+  border-bottom: 1.5px solid;
+  padding: 0 2px 2px;
+}
+.th .th-frac span + span {
+  padding-top: 2px;
+}
+.th .th-fields label {
+  display: flex;
+  gap: 12px;
+  margin: 10px 0;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 650;
+}
+.th .th-fields input {
+  width: 32%;
+  min-width: 96px;
+}
+.th details {
+  padding: 12px;
+  background: #f6f9ff;
+  border-radius: 12px;
+}
+.th details summary {
+  cursor: pointer;
+  font-weight: 750;
+}
+.th .th-download > div {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+.th .th-download b {
+  margin-right: auto;
+}
+.th .th-download button {
+  min-width: 80px;
+}
+@container (max-width:540px) {
+  .th .th-download b {
+    width: 100%;
+  }
+  .th .th-list {
+    padding: 10px;
+  }
+  .th .th-head b {
+    font-size: 14px;
+  }
+  .th button.th-head {
+    padding: 12px;
+    gap: 9px;
+  }
+  .th button {
+    font-size: 12px;
+    padding: 9px;
+  }
+  .th > .th-top,
+  .th .th-settings,
+  .th .th-work,
+  .th .th-download {
+    padding: 12px;
+  }
+  .th .th-counts label {
+    font-size: 11px;
+  }
+  .th .th-icon {
+    width: 36px;
+    height: 36px;
+  }
+  .th .th-work .th-list button {
+    font-size: 15px;
+  }
+}
